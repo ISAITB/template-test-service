@@ -14,7 +14,7 @@
     <version>${version}</version>
     <properties>
         <!-- Dependency and plugin versions. -->
-        <com.gitb.version>1.30.5</com.gitb.version>
+        <com.gitb.version>1.30.6</com.gitb.version>
 #if($useRestApiOrSoapApi.equalsIgnoreCase("S"))
         <org.apache.cxf.version>4.2.4</org.apache.cxf.version>
 #end
